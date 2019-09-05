@@ -1,0 +1,4 @@
+
+ded makes the observation that many components of frameworks are similar to each other, and further, that several components can be composed from other sub-components. This means that ded needs to provide a mechanism for composition that is easy to use, and easy to implement, again subject to the constraint that it should not unduly pessimise an implementation. Components in ded can be described in terms of other components, via an interface specification. Sub-components of a component can be used at any point that their interface satisfies all the constraints imposed by the component. 
+
+Every component must specify an interface, so that other components, and the ded core implementation knows how to use that particular component. 
