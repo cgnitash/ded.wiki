@@ -69,7 +69,7 @@ There are other optional functionalities that may be provided, typically to hand
 
 ### Process
 
-This is something that guides interactions between the various Substrates in a Population.  Frameworks variously refer to instantiations of this concept as, environment, world, fitness-function, optimiser, etc. Implementations of this concept are often used to allow for Substrates to have different properties, such as fitness, etc.  A component can, and should be implemented as a Population if it satisfies the following concepts
+This is something that guides interactions between the various Substrates in a Population.  Frameworks variously refer to instantiations of this concept as, environment, world, fitness-function, optimiser, etc. Implementations of this concept are often used to allow for Substrates to have different properties, such as fitness, etc.  A component can, and should be implemented as a Process if it satisfies the following concepts
 
 * evaluate
 
