@@ -5,6 +5,6 @@
 * [Interface][interface]
 
 [home]: https://github.com/cgnitash/ded/wiki/Home
-[installation]: https://github.com/ded/wiki/Installation
-[concepts]: https://github.com/ded/wiki/Concepts
-[interface]: https://github.com/ded/wiki/Interface
+[installation]: https://github.com/cgnitash/ded/wiki/Installation
+[concepts]: https://github.com/cgnitash/ded/wiki/Concepts
+[interface]: https://github.com/cgnitash/ded/wiki/Interface
