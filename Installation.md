@@ -4,7 +4,7 @@
 
 ### Installation
 1. clone this repo. 
-2. run `make`. This will create the builder program that will handle building ded with different options, different components, etc. This only needs to be done once. Note: you can specify the c++17 compiler to be used with `make CXX=_whatever_`
+2. run `make`. This will create the builder program that will handle building ded with different options, different components, etc. This only needs to be done once. Note: you can specify the c++17 compiler to be used with `make CXX=...`
 3. edit **components.cfg** to select which components you want to be built.
 4. run `./builder` to generate the makefile. A string argument can be passed to this program specifying which compiler, flags, optimiser-levels, etc are to be used. By default the options are `g++ -Wall -Wextra -O3`.
 5. run `make ded`
