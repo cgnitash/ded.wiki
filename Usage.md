@@ -1,4 +1,4 @@
-Once you've built and installed ded, you can start using it. 
+Once you've built and [installed](https://github.com/cgnitash/ded/wiki/Installation) ded, you can start using it. Before trying to use ded, take a quick look at the various [components]() that you should be aware of.
 
 There are 5 kinds of things that ded cares about. 
 
