@@ -2,7 +2,7 @@
 * [Home][home]
 * [Usage][usage]
 * [Components][components]
-** [Encoding][encoding]
+ -  [Encoding][encoding]
 * [Installation][installation]
 
 [home]: https://github.com/cgnitash/ded/wiki/Home
