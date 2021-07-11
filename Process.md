@@ -8,7 +8,7 @@ This means that a Process can take in a Population, do some actions on the Subst
 
 An example of a Process that gives "fitness" to organisms would be `$forager`, an environment that has organisms running around a grid trying to eat food
 
-```
+```c++
 class forager 
 {
   public:
@@ -71,7 +71,7 @@ class forager
 
 An example of a Process that contains nested Processes would be `$sequence` which takes in a Population, passes it through 2 Processes in order, and returns the transformed Population
 
-```
+```c++
 class sequence
 {
 
