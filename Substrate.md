@@ -22,7 +22,7 @@ There are other concepts that a Substrate might satisfy, that are not necessary,
 
 Here's an example Substrate, a Markov Brain. Like all other components, this is just a class with the name you want, and public functions that satisfy the interface specified above
 
-```
+```c++
 class markov_brain
 {
 
