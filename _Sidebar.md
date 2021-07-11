@@ -1,12 +1,9 @@
 # Menu
-* [Home][home]
-* [Usage][usage]
-* [Components][components]
- -  [Encoding][encoding]
-* [Installation][installation]
-
-[home]: https://github.com/cgnitash/ded/wiki/Home
-[usage]: https://github.com/cgnitash/ded/wiki/Usage
-[installation]: https://github.com/cgnitash/ded/wiki/Installation
-[components]: https://github.com/cgnitash/ded/wiki/Components
-[encoding]: https://github.com/cgnitash/ded/wiki/Encoding
+* [Home](https://github.com/cgnitash/ded/wiki/Home)
+* [Usage](https://github.com/cgnitash/ded/wiki/Usage)
+* [Components](https://github.com/cgnitash/ded/wiki/Components)
+  -  [Encoding](https://github.com/cgnitash/ded/wiki/Encoding)
+  -  [Substrate](https://github.com/cgnitash/ded/wiki/Substrate)
+  -  [Population](https://github.com/cgnitash/ded/wiki/Population)
+  -  [Process](https://github.com/cgnitash/ded/wiki/Process)
+* [Installation](https://github.com/cgnitash/ded/wiki/Installation)
