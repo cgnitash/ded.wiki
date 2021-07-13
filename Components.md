@@ -21,3 +21,6 @@ This covers what is known in various contexts as worlds, environments, etc. This
 
 This is the information that is passed between organisms, between organisms, and the environment, etc. Since Signals are the communication mechanism between all the components, there are also specific things related to Signals, namely 1) Tags: these are just Signals that can be added to organisms, and are a way for Processes to communicate the result of evaluating a Population. And 2) Converters: These are basically functions that convert one signal type to another. This is very helpful when composing different components, since the interfaces of each component might need a little tweaking to match other components.
 
+----------
+
+See the wiki pages for each component type, if you want to write your own components. In all cases, if you write a component of type `c_type` named `c_name` (i.e. the class is named `c_name`), then you need to add a folder named `c_name` under `user/c_type/`, and the files need to be named `c_name.cpp` and `c_name.hpp`.
