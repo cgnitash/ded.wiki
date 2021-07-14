@@ -23,4 +23,6 @@ This is the information that is passed between organisms, between organisms, and
 
 ----------
 
-See the wiki pages for each component type, if you want to write your own components. In all cases, if you write a component of type `c_type` named `c_name` (i.e. the class is named `c_name`), then you need to add a folder named `c_name` under `user/c_type/`, and the files need to be named `c_name.cpp` and `c_name.hpp`.
+See the wiki pages for each component type, if you want to write your own components. In all cases, if you write a component of type `c_type` named `c_name` (i.e. the class is named `c_name`), then you need to add a folder named `c_name` under `user/c_type/`, and the files need to be named `c_name.cpp` and `c_name.hpp`. 
+
+After this, add `c_type:c_name` to `components.cfg`, then run `./builder` and `make ded`.
