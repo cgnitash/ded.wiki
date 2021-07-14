@@ -71,7 +71,7 @@ class forager
 
 An example of a Process that reads "fitnesses" of a population, and uses that to generate a new population (i.e. an optimizer), is `$elite_replacement`
 
-```
+```c++
 class elite_replacement
 {
   public:
