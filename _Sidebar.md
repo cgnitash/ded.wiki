@@ -1,5 +1,6 @@
 # Menu
 * [Home](https://github.com/cgnitash/ded/wiki/Home)
+* [Installation](https://github.com/cgnitash/ded/wiki/Installation)
 * [Usage](https://github.com/cgnitash/ded/wiki/Usage)
 * [Components](https://github.com/cgnitash/ded/wiki/Components)
   -  [Encoding](https://github.com/cgnitash/ded/wiki/Encoding)
@@ -7,4 +8,4 @@
   -  [Population](https://github.com/cgnitash/ded/wiki/Population)
   -  [Process](https://github.com/cgnitash/ded/wiki/Process)
   -  [Signal](https://github.com/cgnitash/ded/wiki/Signal)
-* [Installation](https://github.com/cgnitash/ded/wiki/Installation)
+* [Grammar](https://github.com/cgnitash/ded/wiki/Grammar)
