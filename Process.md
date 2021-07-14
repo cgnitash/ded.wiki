@@ -67,6 +67,59 @@ class forager
 };
 ```
 
+-----------
+
+An example of a Process that reads "fitnesses" of a population, and uses that to generate a new population (i.e. an optimizer), is `$elite_replacement`
+
+```
+class elite_replacement
+{
+  public:
+ 
+  // required function to hook in with other components
+  void configuration(ded::specs::ProcessSpec &spec)
+  {
+    // example parameter with constraint, and custom error message if constraint is violated
+    spec.parameter("strength",
+                   strength_,
+                   { { [](double s) { return 0.0 < s && s < 1.0; },     
+                       "strength must be in the range (0.0, 1.0)" } });
+    
+   // tag that is required on organisms before they can be evaluated
+    spec.preTag("value", "double");
+  }
+
+  // required function to evaluate a population
+  ded::concepts::Population evaluate(ded::concepts::Population)
+  {
+    auto pop = populate.getAsVector();
+    
+    // evaluate each organism
+    for (auto & org : pop)
+    {
+      // get the score
+      std::any_cast<double>(org.data.getValue("value"));
+      
+      // decide whether to mutate (i.e. reproduce)
+      org.mutate();
+      // add to another vector 'best_orgs'
+    }
+  
+    // merge into passed in population
+    populate.merge(best_orgs);
+
+    return populate;
+  }
+
+  private:
+  
+  // member variables that are bound as parameters
+  double strength_ = 0.1;
+
+  // arbitrary implementation details ...
+};
+```
+
 ------------
 
 An example of a Process that contains nested Processes would be `$sequence` which takes in a Population, passes it through 2 Processes in order, and returns the transformed Population
