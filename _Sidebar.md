@@ -6,4 +6,5 @@
   -  [Substrate](https://github.com/cgnitash/ded/wiki/Substrate)
   -  [Population](https://github.com/cgnitash/ded/wiki/Population)
   -  [Process](https://github.com/cgnitash/ded/wiki/Process)
+  -  [Signal](https://github.com/cgnitash/ded/wiki/Signal)
 * [Installation](https://github.com/cgnitash/ded/wiki/Installation)
