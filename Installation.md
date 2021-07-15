@@ -1,4 +1,5 @@
 ### Requirements
+* make
 * a C++ compiler (anything newer than GCC-7.3, or Clang-5.0)
 * [range-v3](https://github.com/ericniebler/range-v3) library. Use the master branch. 
 * R (version 3.5 or higher), and Rscript
